@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>برنامه آقا امیر</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:tahoma;
+}
+
+body{
+background:#050505;
+overflow-x:hidden;
+color:#fff;
+}
+
+/* بک گراند */
+.bg{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+overflow:hidden;
+z-index:-1;
+}
+
+.icon{
+position:absolute;
+font-size:45px;
+animation:float linear infinite;
+opacity:.12;
+user-select:none;
+}
+
+.n{
+color:#ff0000;
+text-shadow:
+0 0 10px red,
+0 0 20px red,
+0 0 40px red,
+0 0 70px red;
+font-weight:bold;
+}
+
+.gym{
+color:#FFD700;
+text-shadow:
+0 0 10px gold,
+0 0 25px gold;
+}
+
+@keyframes float{
+0%{
+transform:translateY(120vh) rotate(0deg);
+}
+100%{
+transform:translateY(-130vh) rotate(360deg);
+}
+}
+
+.container{
+width:92%;
+max-width:850px;
+margin:40px auto;
+background:rgba(15,15,15,.85);
+border:2px solid #FFD700;
+border-radius:22px;
+padding:30px;
+box-shadow:
+0 0 20px gold,
+0 0 50px rgba(255,215,0,.3);
+backdrop-filter:blur(6px);
+}
+
+h1{
+text-align:center;
+font-size:38px;
+color:#FFD700;
+text-shadow:
+0 0 10px gold,
+0 0 20px gold,
+0 0 40px gold;
+margin-bottom:20px;
+}
+
+.line{
+height:2px;
+background:linear-gradient(to left,transparent,gold,transparent);
+margin-bottom:30px;
+}
+
+.day{
+font-size:30px;
+color:#FFD700;
+margin-bottom:20px;
+text-shadow:0 0 10px gold;
+}
+
+.workout{
+line-height:2.2;
+font-size:20px;
+}
+
+.workout div{
+padding:12px;
+margin-bottom:12px;
+background:#111;
+border-right:4px solid gold;
+border-radius:12px;
+transition:.3s;
+}
+
+.workout div:hover{
+transform:scale(1.02);
+box-shadow:0 0 20px gold;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="bg">
+
+<span class="icon gym" style="left:5%;animation-duration:17s;">🏋️</span>
+<span class="icon n" style="left:15%;animation-duration:20s;">N</span>
+
+<span class="icon gym" style="left:28%;animation-duration:16s;">💪</span>
+<span class="icon n" style="left:40%;animation-duration:23s;">N</span>
+
+<span class="icon gym" style="left:52%;animation-duration:19s;">🏋️</span>
+<span class="icon n" style="left:63%;animation-duration:14s;">N</span>
+
+<span class="icon gym" style="left:74%;animation-duration:22s;">💪</span>
+<span class="icon n" style="left:86%;animation-duration:18s;">N</span>
+
+<span class="icon gym" style="left:95%;animation-duration:25s;">🏋️</span>
+
+</div>
+
+<div class="container">
+
+<h1>برنامه آقا امیر</h1>
+
+<div class="line"></div>
+
+<div class="day">شنبه</div>
+
+<div class="workout">
+
+<div>شنا دست باز + فلای دستگاه + پرس دستگاه (10-15-20) ×3</div>
+
+<div>پرس بالاسینه اسمیت 8×3</div>
+
+<div>پرس سینه دمبل داخل سینه + قفسه دمبل (10-10) ×3</div>
+
+<div>پرس زیر سینه دمبل چرخشی 8×3</div>
+
+<div>جلو بازو هالتر + جلو بازو سیمکش نشسته (8-18) ×3</div>
+
+<div>جلو بازو دمبل متناوب + چکشی نیمه بالا (8-16) ×3</div>
+
+<div>جلو بازو سیمکش عکس + ساعد موتوری (16-10) ×3</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
